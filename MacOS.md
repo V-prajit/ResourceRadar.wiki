@@ -1,1 +1,2 @@
-![](https://github.com/V-prajit/server_status/blob/395063a2771e011f458ec133029cdff5b5662bd5/Images_for_tutorial/Screenshot%202023-11-13%20at%201.08.54%E2%80%AFAM.png)
+[![](https://github.com/V-prajit/server_status/blob/395063a2771e011f458ec133029cdff5b5662bd5/Images_for_tutorial/Screenshot%202023-11-13%20at%201.08.54%E2%80%AFAM.png)](https://github.com/V-prajit/server_status/blob/8576ed68a0d11f4bbf21c19e1ecf2786378c66d7/Images_for_tutorial/1.png)
+Click on the Launchpad icon on the dock 
